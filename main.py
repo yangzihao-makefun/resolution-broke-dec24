@@ -30,5 +30,7 @@ def main():
 if __name__ == "__main__":
     main()
 
+# Second revision Dec 24: ran locally, resolution line
+# inside the cap; output verified.
 # Revision pass Dec 24: broken lift plus pizza is the how;
 # line kept exactly as written.
